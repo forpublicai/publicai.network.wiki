@@ -21,18 +21,43 @@ Important ideas in the paper:
 
 ## Key ideas in the papers
 
-### The Value of Open Source Software - Hoffman, Nagle, and Zhou
+### The economic value of OSS
 
-The paper highlights work on the economic value of OSS.
+[The Value of Open Source Software - Hoffman, Nagle, and Zhou](
+https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf)
 
-https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf
-
-"We find a value ranging from $1.22 billion to $6.22 billion if we were to decide as a society
+- This paper estimates the economic value of OSS.
+- Key quote: "We find a value ranging from $1.22 billion to $6.22 billion if we were to decide as a society
 to recreate all widely used OSS on the supply side. However, considering the actual usage of OSS
 leads to a demand-side value that is orders of magnitude larger and ranges from $2.59 trillion to
 $13.18 trillion, if each firm who used an OSS package had to recreate it from scratch (e.g., the
 concept of OSS did not exist). We document substantial heterogeneity of the value of OSS by
 programming language and internal vs outward-facing programming efforts."
+
+[Statement from Economists on the Importance of Open Source AI](https://open.mozilla.org/economists/)
+
+- A joint letter highlighting the benefits of OSS
+
+### Model Merging
+
+[Scalable Data Ablation Approximations for Language Models through Modular Training and Merging - Na et al](Scalable Data Ablation Approximations for Language Models through Modular Training and Merging)
+
+- This paper describes an approach for "modular training"
+- the focus is on helping researchers "find beneficial data mixtures for their own models and data"
+- more general implications for model merging
+
+More on model merging in general:
+- [What Matters for Model Merging at Scale?](https://arxiv.org/abs/2410.03617)
+
+
+### Historical examples
+
+- CERN
+- Airbus
+  - https://en.wikipedia.org/wiki/History_of_Airbus
+- Singapore airlines
+
+
 
 ## Open Questions to Answer in Technical Blog posts, research papers, micro blogs, etc.
 
