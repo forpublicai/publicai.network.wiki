@@ -1,6 +1,6 @@
 # A public ai consortium annotated bibliography / appendix
 
-This page contains content meant to supplement and complement several papers and resources advocating for "public AI" (in particular, work from the [Public AI Network](https://publicai.network/) and [Mozilla](https://www.mozillafoundation.org/en/research/library/public-ai/))). The goal is to provide an additional forum for additional discussion.
+This page contains content meant to supplement and complement several papers and resources advocating for "public AI" (in particular, work from the [Public AI Network](https://publicai.network/) and [Mozilla](https://www.mozillafoundation.org/en/research/library/public-ai/)). The goal is to provide an additional forum for additional discussion.
 
 ## Other papers
 
